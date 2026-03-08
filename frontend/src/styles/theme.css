@@ -1,0 +1,45 @@
+/* 兔兔行程助手 —— 暖色主题变量 */
+:root {
+  --color-primary: #ff8c69;       /* 珊瑚橙 */
+  --color-primary-light: #ffb49a; /* 浅珊瑚 */
+  --color-primary-dark: #e0704f;  /* 深珊瑚 */
+  --color-bg: #fff8f5;            /* 米白底色 */
+  --color-card: #ffffff;
+  --color-text: #3d2b1f;          /* 深棕文字 */
+  --color-text-muted: #a08070;    /* 浅棕辅助文字 */
+  --color-success: #67c23a;
+  --color-warning: #e6a23c;
+  --color-border: #f0e0d8;
+  --radius-card: 16px;
+  --shadow-card: 0 2px 16px rgba(255, 140, 105, 0.12);
+}
+
+/* 覆盖 Element Plus 主色 */
+:root {
+  --el-color-primary: var(--color-primary);
+  --el-color-primary-light-3: var(--color-primary-light);
+  --el-color-primary-dark-2: var(--color-primary-dark);
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  font-family: 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* 全局卡片样式 */
+.card {
+  background: var(--color-card);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-card);
+  padding: 20px;
+}
+
+/* 移动端底部导航占位 */
+.page-content {
+  padding-bottom: 70px;
+}

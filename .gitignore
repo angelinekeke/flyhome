@@ -1,0 +1,15 @@
+# 敏感配置文件（含密码/密钥，禁止上传）
+env.production
+.env
+.env.*
+backend/.env
+
+# 依赖
+node_modules/
+
+# 日志
+*.log
+
+# 系统文件
+.DS_Store
+Thumbs.db
